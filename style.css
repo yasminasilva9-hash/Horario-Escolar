@@ -1,0 +1,44 @@
+/* Seus estilos originais */
+h1 {
+    font-size: 80px;
+    text-align: center;
+    color: #7c0e41;
+}
+
+table { 
+    margin: 30px auto;
+    width: 80%;
+    border-collapse: collapse;  
+} 
+
+th, td { 
+    border: 1px solid black;  
+    padding: 10px; 
+    text-align: center; 
+} 
+
+th { 
+    background-color: #e90e7c;  
+    color: white; 
+} 
+
+
+.pbe { background-color: #ffe0b2; }         
+.lima { background-color: #e1bee7; }        
+.portugues { background-color: #ffcdd2; }   
+.matematica { background-color: #bbdefb; }  
+.fisica { background-color: #c8e6c9; }      
+.quimica { background-color: #d1c4e9; }     
+.biologia { background-color: #dcedc8; }    
+.historia { background-color: #b2dfdb; }    
+.geografia { background-color: #fff9c4; }   
+.ingles { background-color: #cfd8dc; }      
+.filosofia { background-color: #ecc994; }   
+.sociologia { background-color: #f0f4c3; }  
+.arte { background-color: #ffccbc; }        
+.ed-fisica { background-color: #e0f7fa; }   
+.intervalo { 
+    background-color: #b8b0b0; 
+    font-weight: bold;
+    font-style: italic;
+}
